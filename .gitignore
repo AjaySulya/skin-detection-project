@@ -3,7 +3,7 @@ data/
 dataset/
 *.jpg
 *.jpeg
-*.png
+# *.png
 *.bmp
 *.tif
 *.tiff
@@ -16,7 +16,7 @@ model/*.index
 model/*.data-*
 model/checkpoint
 
-plots/
+# plots/
 
 
 model/results.json
